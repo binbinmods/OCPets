@@ -1,0 +1,7 @@
+{
+  "name": "OC_Pets",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/binbinmods/OCPets",
+  "description": "A mod that ...",
+  "dependencies": ["BepInEx-BepInExPack_AcrossTheObelisk-5.4.23"]
+}
